@@ -5,5 +5,10 @@
 plot path using javascript LineString
 - Maps API for JavaScript - [documentation link](https://maptalks.org/maptalks.js/api/0.x/LineString.html)
 
+D3 examples:
+- [Plotting points on a map in D3](http://bl.ocks.org/phil-pedruco/7745589)
+- [Flight Paths Edge Bundling](https://bl.ocks.org/sjengle/2e58e83685f6d854aa40c7bc546aeb24)
+
+[d3-geo documentation](https://github.com/d3/d3-geo)
 
 
