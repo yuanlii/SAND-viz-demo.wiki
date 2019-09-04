@@ -21,4 +21,7 @@ visualization reference:
 - [d3 plot on map](http://bl.ocks.org/phil-pedruco/7745589)
 
 
+### Working with CSS 
+- [How to add CSS to a Webpage](https://www.quackit.com/css/tutorial/implementing_css.cfm)
+
 
