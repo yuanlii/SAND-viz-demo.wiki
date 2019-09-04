@@ -20,3 +20,16 @@ cd to project root directory, and create my heroku app:
 $ cd ~/myapp
 heroku create
 ```
+
+Same as general add, commit and push codes to github:
+```
+$ git add .
+$ git commit -m "My first commit"
+$ git push heroku master
+```
+
+error message occurs:
+```
+remote:  !     No default language could be detected for this app.
+```
+--> seems that heroku cannot detect the language for the web app... (static html built with static data and d3 visualization) TODO: try deploy d3 visualization to Django or Flask or other web app first ...
