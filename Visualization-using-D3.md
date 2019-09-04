@@ -25,5 +25,7 @@ visualization reference:
 - [How to add CSS to a Webpage](https://www.quackit.com/css/tutorial/implementing_css.cfm)
 
 ### Bootstrap theme
-- [official website](https://startbootstrap.com/themes/)
+- [Bootstrap official website](https://startbootstrap.com/themes/)
+  - good themes & templates: [simple sidebar](https://startbootstrap.com/previews/simple-sidebar/)
+
 
